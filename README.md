@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Mikel Maldonado, @MikelMC96byte on GitHub.
 - 👀 I’m interested in programming, security, technology and science in general. 
-- 🌱 Currently working as Sysadmin in an IT department and learning Web Applications Development.
+- 🌱 Currently working as the IT guy, specialized in cloud and devops... life is hard... from AWS to why doesn't the printer print in color... Don't tell anything, but it was me. 
 - 💞️ Looking forward to work on fun and useful open source proyects.
 
 <!---
